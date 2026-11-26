@@ -1,11 +1,11 @@
 [Outbound RDU -> GLA/EDI] 140 availability rows from cached search
-[Outbound RDU -> GLA/EDI] 81 options pass filters
+[Outbound RDU -> GLA/EDI] 80 options pass filters
 [Return GLA/EDI -> RDU] 127 availability rows from cached search
-[Return GLA/EDI -> RDU] 68 options pass filters
+[Return GLA/EDI -> RDU] 63 options pass filters
 [cash outbound|economy] 12 itineraries; lowest=462
-[cash return|economy] 14 itineraries; lowest=950
+[cash return|economy] 14 itineraries; lowest=949
 [cash roundtrip|economy] 12 itineraries; lowest=1204
 [cash outbound|business] 10 itineraries; lowest=2786
-[cash return|business] 10 itineraries; lowest=2243
-[cash roundtrip|business] 11 itineraries; lowest=5369
+[cash return|business] 10 itineraries; lowest=2550
+[cash roundtrip|business] 10 itineraries; lowest=5506
 [positioning] using cached fares from 2026-11-23
