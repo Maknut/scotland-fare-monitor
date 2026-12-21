@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-20T15:46:31.507517+00:00",
+  "checked_at": "2026-12-21T19:54:28.852463+00:00",
   "options": {
     "Outbound RDU -> GLA/EDI|2027-07-09|etihad|economy|RDU|LHR|AF75, AF1580": {
       "key": "Outbound RDU -> GLA/EDI|2027-07-09|etihad|economy|RDU|LHR|AF75, AF1580",
@@ -116,29 +116,6 @@
       "trip_id": "3Gon6pl9JJ3LX4Zd1nUwnv2H0T9",
       "leg": "outbound"
     },
-    "Outbound RDU -> GLA/EDI|2027-07-09|alaska|economy|PHL|EDI|EI114, EI3254": {
-      "key": "Outbound RDU -> GLA/EDI|2027-07-09|alaska|economy|PHL|EDI|EI114, EI3254",
-      "search": "Outbound RDU -> GLA/EDI",
-      "date": "2027-07-09",
-      "source": "alaska",
-      "cabin": "economy",
-      "origin": "PHL",
-      "destination": "EDI",
-      "flight_numbers": "EI114, EI3254",
-      "carriers": "EI",
-      "stops": 1,
-      "seats": 4,
-      "mileage": 87500,
-      "taxes": 3010,
-      "taxes_currency": "USD",
-      "departs_at": "2027-07-09T20:25:00Z",
-      "arrives_at": "2027-07-10T12:55:00Z",
-      "total_duration_min": 690,
-      "layovers": [],
-      "availability_id": "3Gnbg4h7IA93TiTDjSuNHllJX0y",
-      "trip_id": "3Hrn10t2x5Gkrs1RkDw1OVsesbB",
-      "leg": "outbound"
-    },
     "Outbound RDU -> GLA/EDI|2027-07-09|alaska|economy|PHL|EDI|EI114, EI3252": {
       "key": "Outbound RDU -> GLA/EDI|2027-07-09|alaska|economy|PHL|EDI|EI114, EI3252",
       "search": "Outbound RDU -> GLA/EDI",
@@ -160,29 +137,6 @@
       "layovers": [],
       "availability_id": "3Gnbg4h7IA93TiTDjSuNHllJX0y",
       "trip_id": "3Hrn11gpZ1mCWhCLnYfVxUD9CvN",
-      "leg": "outbound"
-    },
-    "Outbound RDU -> GLA/EDI|2027-07-09|alaska|economy|PHL|EDI|EI114, EI3258": {
-      "key": "Outbound RDU -> GLA/EDI|2027-07-09|alaska|economy|PHL|EDI|EI114, EI3258",
-      "search": "Outbound RDU -> GLA/EDI",
-      "date": "2027-07-09",
-      "source": "alaska",
-      "cabin": "economy",
-      "origin": "PHL",
-      "destination": "EDI",
-      "flight_numbers": "EI114, EI3258",
-      "carriers": "EI",
-      "stops": 1,
-      "seats": 4,
-      "mileage": 87500,
-      "taxes": 3010,
-      "taxes_currency": "USD",
-      "departs_at": "2027-07-09T20:25:00Z",
-      "arrives_at": "2027-07-10T19:50:00Z",
-      "total_duration_min": 1105,
-      "layovers": [],
-      "availability_id": "3Gnbg4h7IA93TiTDjSuNHllJX0y",
-      "trip_id": "3Hrn16NArgpcI7kOJt04Klhtkik",
       "leg": "outbound"
     },
     "Outbound RDU -> GLA/EDI|2027-07-09|alaska|economy|PHL|EDI|EI114, EI3256": {
@@ -208,6 +162,29 @@
       "trip_id": "3Hrn11PvUmoRogWSBUolVw8H45S",
       "leg": "outbound"
     },
+    "Outbound RDU -> GLA/EDI|2027-07-09|alaska|economy|PHL|EDI|EI114, EI3254": {
+      "key": "Outbound RDU -> GLA/EDI|2027-07-09|alaska|economy|PHL|EDI|EI114, EI3254",
+      "search": "Outbound RDU -> GLA/EDI",
+      "date": "2027-07-09",
+      "source": "alaska",
+      "cabin": "economy",
+      "origin": "PHL",
+      "destination": "EDI",
+      "flight_numbers": "EI114, EI3254",
+      "carriers": "EI",
+      "stops": 1,
+      "seats": 4,
+      "mileage": 87500,
+      "taxes": 3010,
+      "taxes_currency": "USD",
+      "departs_at": "2027-07-09T20:25:00Z",
+      "arrives_at": "2027-07-10T12:55:00Z",
+      "total_duration_min": 690,
+      "layovers": [],
+      "availability_id": "3Gnbg4h7IA93TiTDjSuNHllJX0y",
+      "trip_id": "3Hrn10t2x5Gkrs1RkDw1OVsesbB",
+      "leg": "outbound"
+    },
     "Outbound RDU -> GLA/EDI|2027-07-09|alaska|economy|PHL|EDI|EI114, EI3554": {
       "key": "Outbound RDU -> GLA/EDI|2027-07-09|alaska|economy|PHL|EDI|EI114, EI3554",
       "search": "Outbound RDU -> GLA/EDI",
@@ -231,27 +208,27 @@
       "trip_id": "3Hrn14Dm13HMRmHv0GPuwkPyOaF",
       "leg": "outbound"
     },
-    "Outbound RDU -> GLA/EDI|2027-07-09|alaska|economy|JFK|EDI|EI104, EI3252": {
-      "key": "Outbound RDU -> GLA/EDI|2027-07-09|alaska|economy|JFK|EDI|EI104, EI3252",
+    "Outbound RDU -> GLA/EDI|2027-07-09|alaska|economy|PHL|EDI|EI114, EI3258": {
+      "key": "Outbound RDU -> GLA/EDI|2027-07-09|alaska|economy|PHL|EDI|EI114, EI3258",
       "search": "Outbound RDU -> GLA/EDI",
       "date": "2027-07-09",
       "source": "alaska",
       "cabin": "economy",
-      "origin": "JFK",
+      "origin": "PHL",
       "destination": "EDI",
-      "flight_numbers": "EI104, EI3252",
+      "flight_numbers": "EI114, EI3258",
       "carriers": "EI",
       "stops": 1,
       "seats": 4,
       "mileage": 87500,
       "taxes": 3010,
       "taxes_currency": "USD",
-      "departs_at": "2027-07-09T16:45:00Z",
-      "arrives_at": "2027-07-10T11:40:00Z",
-      "total_duration_min": 835,
+      "departs_at": "2027-07-09T20:25:00Z",
+      "arrives_at": "2027-07-10T19:50:00Z",
+      "total_duration_min": 1105,
       "layovers": [],
-      "availability_id": "3Gq0dOLq26dRImzrU2fKoJTr8tA",
-      "trip_id": "3HrCiMgCJ6X414yJ3MdY7ZRh1SH",
+      "availability_id": "3Gnbg4h7IA93TiTDjSuNHllJX0y",
+      "trip_id": "3Hrn16NArgpcI7kOJt04Klhtkik",
       "leg": "outbound"
     },
     "Outbound RDU -> GLA/EDI|2027-07-09|alaska|economy|JFK|EDI|EI104, EI3254": {
@@ -275,6 +252,29 @@
       "layovers": [],
       "availability_id": "3Gq0dOLq26dRImzrU2fKoJTr8tA",
       "trip_id": "3HrCiJMqtGrYFBzMQGpBp8AkCxe",
+      "leg": "outbound"
+    },
+    "Outbound RDU -> GLA/EDI|2027-07-09|alaska|economy|JFK|EDI|EI104, EI3250": {
+      "key": "Outbound RDU -> GLA/EDI|2027-07-09|alaska|economy|JFK|EDI|EI104, EI3250",
+      "search": "Outbound RDU -> GLA/EDI",
+      "date": "2027-07-09",
+      "source": "alaska",
+      "cabin": "economy",
+      "origin": "JFK",
+      "destination": "EDI",
+      "flight_numbers": "EI104, EI3250",
+      "carriers": "EI",
+      "stops": 1,
+      "seats": 4,
+      "mileage": 87500,
+      "taxes": 3010,
+      "taxes_currency": "USD",
+      "departs_at": "2027-07-09T16:45:00Z",
+      "arrives_at": "2027-07-10T08:00:00Z",
+      "total_duration_min": 615,
+      "layovers": [],
+      "availability_id": "3Gq0dOLq26dRImzrU2fKoJTr8tA",
+      "trip_id": "3HrCiPdL09eLgY3OM3TMj2WyS4Q",
       "leg": "outbound"
     },
     "Outbound RDU -> GLA/EDI|2027-07-09|alaska|economy|JFK|EDI|EI104, EI3256": {
@@ -323,29 +323,6 @@
       "trip_id": "3HrCiOuvgYPfqPWhp5MbLMnwac8",
       "leg": "outbound"
     },
-    "Outbound RDU -> GLA/EDI|2027-07-09|alaska|economy|JFK|EDI|EI104, EI3250": {
-      "key": "Outbound RDU -> GLA/EDI|2027-07-09|alaska|economy|JFK|EDI|EI104, EI3250",
-      "search": "Outbound RDU -> GLA/EDI",
-      "date": "2027-07-09",
-      "source": "alaska",
-      "cabin": "economy",
-      "origin": "JFK",
-      "destination": "EDI",
-      "flight_numbers": "EI104, EI3250",
-      "carriers": "EI",
-      "stops": 1,
-      "seats": 4,
-      "mileage": 87500,
-      "taxes": 3010,
-      "taxes_currency": "USD",
-      "departs_at": "2027-07-09T16:45:00Z",
-      "arrives_at": "2027-07-10T08:00:00Z",
-      "total_duration_min": 615,
-      "layovers": [],
-      "availability_id": "3Gq0dOLq26dRImzrU2fKoJTr8tA",
-      "trip_id": "3HrCiPdL09eLgY3OM3TMj2WyS4Q",
-      "leg": "outbound"
-    },
     "Outbound RDU -> GLA/EDI|2027-07-09|alaska|economy|JFK|EDI|EI104, EI3552": {
       "key": "Outbound RDU -> GLA/EDI|2027-07-09|alaska|economy|JFK|EDI|EI104, EI3552",
       "search": "Outbound RDU -> GLA/EDI",
@@ -390,6 +367,29 @@
       "layovers": [],
       "availability_id": "3Gq0dOLq26dRImzrU2fKoJTr8tA",
       "trip_id": "3HrCiLe9ixN2q5DUB5yb5PenRPU",
+      "leg": "outbound"
+    },
+    "Outbound RDU -> GLA/EDI|2027-07-09|alaska|economy|JFK|EDI|EI104, EI3252": {
+      "key": "Outbound RDU -> GLA/EDI|2027-07-09|alaska|economy|JFK|EDI|EI104, EI3252",
+      "search": "Outbound RDU -> GLA/EDI",
+      "date": "2027-07-09",
+      "source": "alaska",
+      "cabin": "economy",
+      "origin": "JFK",
+      "destination": "EDI",
+      "flight_numbers": "EI104, EI3252",
+      "carriers": "EI",
+      "stops": 1,
+      "seats": 4,
+      "mileage": 87500,
+      "taxes": 3010,
+      "taxes_currency": "USD",
+      "departs_at": "2027-07-09T16:45:00Z",
+      "arrives_at": "2027-07-10T11:40:00Z",
+      "total_duration_min": 835,
+      "layovers": [],
+      "availability_id": "3Gq0dOLq26dRImzrU2fKoJTr8tA",
+      "trip_id": "3HrCiMgCJ6X414yJ3MdY7ZRh1SH",
       "leg": "outbound"
     },
     "Outbound RDU -> GLA/EDI|2027-07-09|alaska|economy|JFK|EDI|EI106, EI3252": {
@@ -461,29 +461,6 @@
       "trip_id": "3Kn2hVyWpJp1LGxr7P22g2KkgaU",
       "leg": "outbound"
     },
-    "Outbound RDU -> GLA/EDI|2027-07-09|alaska|economy|JFK|EDI|EI108, EI3258": {
-      "key": "Outbound RDU -> GLA/EDI|2027-07-09|alaska|economy|JFK|EDI|EI108, EI3258",
-      "search": "Outbound RDU -> GLA/EDI",
-      "date": "2027-07-09",
-      "source": "alaska",
-      "cabin": "economy",
-      "origin": "JFK",
-      "destination": "EDI",
-      "flight_numbers": "EI108, EI3258",
-      "carriers": "EI",
-      "stops": 1,
-      "seats": 4,
-      "mileage": 87500,
-      "taxes": 3010,
-      "taxes_currency": "USD",
-      "departs_at": "2027-07-09T23:55:00Z",
-      "arrives_at": "2027-07-10T19:50:00Z",
-      "total_duration_min": 895,
-      "layovers": [],
-      "availability_id": "3Gq0dOLq26dRImzrU2fKoJTr8tA",
-      "trip_id": "3HrCiNJ49wEn4BNXKkCjHknDDxz",
-      "leg": "outbound"
-    },
     "Outbound RDU -> GLA/EDI|2027-07-09|alaska|economy|JFK|EDI|EI108, EI3256": {
       "key": "Outbound RDU -> GLA/EDI|2027-07-09|alaska|economy|JFK|EDI|EI108, EI3256",
       "search": "Outbound RDU -> GLA/EDI",
@@ -505,6 +482,29 @@
       "layovers": [],
       "availability_id": "3Gq0dOLq26dRImzrU2fKoJTr8tA",
       "trip_id": "3HrCiK56SspExaHJonqujFWp0ik",
+      "leg": "outbound"
+    },
+    "Outbound RDU -> GLA/EDI|2027-07-09|alaska|economy|JFK|EDI|EI108, EI3258": {
+      "key": "Outbound RDU -> GLA/EDI|2027-07-09|alaska|economy|JFK|EDI|EI108, EI3258",
+      "search": "Outbound RDU -> GLA/EDI",
+      "date": "2027-07-09",
+      "source": "alaska",
+      "cabin": "economy",
+      "origin": "JFK",
+      "destination": "EDI",
+      "flight_numbers": "EI108, EI3258",
+      "carriers": "EI",
+      "stops": 1,
+      "seats": 4,
+      "mileage": 87500,
+      "taxes": 3010,
+      "taxes_currency": "USD",
+      "departs_at": "2027-07-09T23:55:00Z",
+      "arrives_at": "2027-07-10T19:50:00Z",
+      "total_duration_min": 895,
+      "layovers": [],
+      "availability_id": "3Gq0dOLq26dRImzrU2fKoJTr8tA",
+      "trip_id": "3HrCiNJ49wEn4BNXKkCjHknDDxz",
       "leg": "outbound"
     },
     "Outbound RDU -> GLA/EDI|2027-07-09|alaska|economy|RDU|LHR|EI84, EI168": {
@@ -530,29 +530,6 @@
       "trip_id": "3HrUguw7o7WWmgmTvhyZjJO84IP",
       "leg": "outbound"
     },
-    "Outbound RDU -> GLA/EDI|2027-07-09|alaska|economy|RDU|LHR|EI84, EI158": {
-      "key": "Outbound RDU -> GLA/EDI|2027-07-09|alaska|economy|RDU|LHR|EI84, EI158",
-      "search": "Outbound RDU -> GLA/EDI",
-      "date": "2027-07-09",
-      "source": "alaska",
-      "cabin": "economy",
-      "origin": "RDU",
-      "destination": "LHR",
-      "flight_numbers": "EI84, EI158",
-      "carriers": "EI",
-      "stops": 1,
-      "seats": 4,
-      "mileage": 62500,
-      "taxes": 3010,
-      "taxes_currency": "USD",
-      "departs_at": "2027-07-09T20:25:00Z",
-      "arrives_at": "2027-07-10T11:15:00Z",
-      "total_duration_min": 590,
-      "layovers": [],
-      "availability_id": "3Gq0hnEwMm6v3RZjff6ItaNhjN3",
-      "trip_id": "3HrUgy7PN5CwkRojFaZ41ESBMvr",
-      "leg": "outbound"
-    },
     "Outbound RDU -> GLA/EDI|2027-07-09|alaska|economy|RDU|LHR|EI84, EI162": {
       "key": "Outbound RDU -> GLA/EDI|2027-07-09|alaska|economy|RDU|LHR|EI84, EI162",
       "search": "Outbound RDU -> GLA/EDI",
@@ -576,6 +553,29 @@
       "trip_id": "3HrUguwxXfce670Nbnk41l0gbku",
       "leg": "outbound"
     },
+    "Outbound RDU -> GLA/EDI|2027-07-09|alaska|economy|RDU|LHR|EI84, EI158": {
+      "key": "Outbound RDU -> GLA/EDI|2027-07-09|alaska|economy|RDU|LHR|EI84, EI158",
+      "search": "Outbound RDU -> GLA/EDI",
+      "date": "2027-07-09",
+      "source": "alaska",
+      "cabin": "economy",
+      "origin": "RDU",
+      "destination": "LHR",
+      "flight_numbers": "EI84, EI158",
+      "carriers": "EI",
+      "stops": 1,
+      "seats": 4,
+      "mileage": 62500,
+      "taxes": 3010,
+      "taxes_currency": "USD",
+      "departs_at": "2027-07-09T20:25:00Z",
+      "arrives_at": "2027-07-10T11:15:00Z",
+      "total_duration_min": 590,
+      "layovers": [],
+      "availability_id": "3Gq0hnEwMm6v3RZjff6ItaNhjN3",
+      "trip_id": "3HrUgy7PN5CwkRojFaZ41ESBMvr",
+      "leg": "outbound"
+    },
     "Outbound RDU -> GLA/EDI|2027-07-09|alaska|economy|RDU|LHR|EI84, EI178": {
       "key": "Outbound RDU -> GLA/EDI|2027-07-09|alaska|economy|RDU|LHR|EI84, EI178",
       "search": "Outbound RDU -> GLA/EDI",
@@ -597,6 +597,29 @@
       "layovers": [],
       "availability_id": "3Gq0hnEwMm6v3RZjff6ItaNhjN3",
       "trip_id": "3HrUguJlfTeS1MIdbHs8IgBeqKw",
+      "leg": "outbound"
+    },
+    "Outbound RDU -> GLA/EDI|2027-07-09|alaska|economy|RDU|LHR|EI84, EI172": {
+      "key": "Outbound RDU -> GLA/EDI|2027-07-09|alaska|economy|RDU|LHR|EI84, EI172",
+      "search": "Outbound RDU -> GLA/EDI",
+      "date": "2027-07-09",
+      "source": "alaska",
+      "cabin": "economy",
+      "origin": "RDU",
+      "destination": "LHR",
+      "flight_numbers": "EI84, EI172",
+      "carriers": "EI",
+      "stops": 1,
+      "seats": 4,
+      "mileage": 62500,
+      "taxes": 3010,
+      "taxes_currency": "USD",
+      "departs_at": "2027-07-09T20:25:00Z",
+      "arrives_at": "2027-07-10T17:20:00Z",
+      "total_duration_min": 955,
+      "layovers": [],
+      "availability_id": "3Gq0hnEwMm6v3RZjff6ItaNhjN3",
+      "trip_id": "3HrUgxsnFRTmaMrya2VR0ou6g4n",
       "leg": "outbound"
     },
     "Outbound RDU -> GLA/EDI|2027-07-09|alaska|economy|RDU|LHR|EI84, EI164": {
@@ -666,29 +689,6 @@
       "layovers": [],
       "availability_id": "3Gq0hnEwMm6v3RZjff6ItaNhjN3",
       "trip_id": "3HrUguCO8dto51xOPYxEUbdBPiV",
-      "leg": "outbound"
-    },
-    "Outbound RDU -> GLA/EDI|2027-07-09|alaska|economy|RDU|LHR|EI84, EI172": {
-      "key": "Outbound RDU -> GLA/EDI|2027-07-09|alaska|economy|RDU|LHR|EI84, EI172",
-      "search": "Outbound RDU -> GLA/EDI",
-      "date": "2027-07-09",
-      "source": "alaska",
-      "cabin": "economy",
-      "origin": "RDU",
-      "destination": "LHR",
-      "flight_numbers": "EI84, EI172",
-      "carriers": "EI",
-      "stops": 1,
-      "seats": 4,
-      "mileage": 62500,
-      "taxes": 3010,
-      "taxes_currency": "USD",
-      "departs_at": "2027-07-09T20:25:00Z",
-      "arrives_at": "2027-07-10T17:20:00Z",
-      "total_duration_min": 955,
-      "layovers": [],
-      "availability_id": "3Gq0hnEwMm6v3RZjff6ItaNhjN3",
-      "trip_id": "3HrUgxsnFRTmaMrya2VR0ou6g4n",
       "leg": "outbound"
     },
     "Outbound RDU -> GLA/EDI|2027-07-09|alaska|economy|RDU|LHR|FI820, FI450": {
@@ -840,7 +840,7 @@
       "flight_numbers": "KL618, KL927",
       "carriers": "KL, KL",
       "stops": 1,
-      "seats": 9,
+      "seats": 2,
       "mileage": 37000,
       "taxes": 15819,
       "taxes_currency": "USD",
@@ -886,7 +886,7 @@
       "flight_numbers": "AF11, AF1486",
       "carriers": "AF, AF",
       "stops": 1,
-      "seats": 9,
+      "seats": 2,
       "mileage": 36000,
       "taxes": 14810,
       "taxes_currency": "USD",
@@ -896,6 +896,52 @@
       "layovers": [],
       "availability_id": "3GZAjHKf4sah0kMkdIhepTb1gbq",
       "trip_id": "3MiEVbVwnuQHwutxP8O2cUzjQsN",
+      "leg": "outbound"
+    },
+    "Outbound RDU -> GLA/EDI|2027-07-09|flyingblue|economy|JFK|EDI|KL642, KL923": {
+      "key": "Outbound RDU -> GLA/EDI|2027-07-09|flyingblue|economy|JFK|EDI|KL642, KL923",
+      "search": "Outbound RDU -> GLA/EDI",
+      "date": "2027-07-09",
+      "source": "flyingblue",
+      "cabin": "economy",
+      "origin": "JFK",
+      "destination": "EDI",
+      "flight_numbers": "KL642, KL923",
+      "carriers": "KL, KL",
+      "stops": 1,
+      "seats": 5,
+      "mileage": 40000,
+      "taxes": 15819,
+      "taxes_currency": "USD",
+      "departs_at": "2027-07-09T16:40:00Z",
+      "arrives_at": "2027-07-10T08:30:00Z",
+      "total_duration_min": 650,
+      "layovers": [],
+      "availability_id": "3GZAjHKf4sah0kMkdIhepTb1gbq",
+      "trip_id": "3GgIp1KvBJdBIspokPURoM5QkTD",
+      "leg": "outbound"
+    },
+    "Outbound RDU -> GLA/EDI|2027-07-09|flyingblue|economy|JFK|EDI|AF5, AF1686": {
+      "key": "Outbound RDU -> GLA/EDI|2027-07-09|flyingblue|economy|JFK|EDI|AF5, AF1686",
+      "search": "Outbound RDU -> GLA/EDI",
+      "date": "2027-07-09",
+      "source": "flyingblue",
+      "cabin": "economy",
+      "origin": "JFK",
+      "destination": "EDI",
+      "flight_numbers": "AF5, AF1686",
+      "carriers": "AF, AF",
+      "stops": 1,
+      "seats": 9,
+      "mileage": 82000,
+      "taxes": 14810,
+      "taxes_currency": "USD",
+      "departs_at": "2027-07-09T18:30:00Z",
+      "arrives_at": "2027-07-10T10:35:00Z",
+      "total_duration_min": 665,
+      "layovers": [],
+      "availability_id": "3GZAjHKf4sah0kMkdIhepTb1gbq",
+      "trip_id": "3MiEVdDAJtwAjPgXGYNPAmnTCJM",
       "leg": "outbound"
     },
     "Outbound RDU -> GLA/EDI|2027-07-09|flyingblue|economy|JFK|EDI|KL646, KL925": {
@@ -921,6 +967,29 @@
       "trip_id": "3LLjHE0XSiSgPMNCAuzMFyoIklG",
       "leg": "outbound"
     },
+    "Outbound RDU -> GLA/EDI|2027-07-09|flyingblue|economy|JFK|EDI|KL644, KL927": {
+      "key": "Outbound RDU -> GLA/EDI|2027-07-09|flyingblue|economy|JFK|EDI|KL644, KL927",
+      "search": "Outbound RDU -> GLA/EDI",
+      "date": "2027-07-09",
+      "source": "flyingblue",
+      "cabin": "economy",
+      "origin": "JFK",
+      "destination": "EDI",
+      "flight_numbers": "KL644, KL927",
+      "carriers": "KL, KL",
+      "stops": 1,
+      "seats": 3,
+      "mileage": 40000,
+      "taxes": 15819,
+      "taxes_currency": "USD",
+      "departs_at": "2027-07-09T21:10:00Z",
+      "arrives_at": "2027-07-10T12:15:00Z",
+      "total_duration_min": 605,
+      "layovers": [],
+      "availability_id": "3GZAjHKf4sah0kMkdIhepTb1gbq",
+      "trip_id": "3LLjHKFnm4Z9t6r0YimyXPBPFlt",
+      "leg": "outbound"
+    },
     "Outbound RDU -> GLA/EDI|2027-07-09|flyingblue|economy|JFK|EDI|AF7, AF1386": {
       "key": "Outbound RDU -> GLA/EDI|2027-07-09|flyingblue|economy|JFK|EDI|AF7, AF1386",
       "search": "Outbound RDU -> GLA/EDI",
@@ -932,8 +1001,8 @@
       "flight_numbers": "AF7, AF1386",
       "carriers": "AF, AF",
       "stops": 1,
-      "seats": 4,
-      "mileage": 55500,
+      "seats": 9,
+      "mileage": 67500,
       "taxes": 14810,
       "taxes_currency": "USD",
       "departs_at": "2027-07-09T21:30:00Z",
@@ -955,8 +1024,8 @@
       "flight_numbers": "AF33, AF1386",
       "carriers": "AF, AF",
       "stops": 1,
-      "seats": 2,
-      "mileage": 60000,
+      "seats": 7,
+      "mileage": 72000,
       "taxes": 14810,
       "taxes_currency": "USD",
       "departs_at": "2027-07-09T20:10:00Z",
@@ -978,8 +1047,8 @@
       "flight_numbers": "KL622, KL929",
       "carriers": "KL, KL",
       "stops": 1,
-      "seats": 2,
-      "mileage": 42500,
+      "seats": 9,
+      "mileage": 49500,
       "taxes": 15819,
       "taxes_currency": "USD",
       "departs_at": "2027-07-09T22:40:00Z",
@@ -987,7 +1056,7 @@
       "total_duration_min": 750,
       "layovers": [],
       "availability_id": "3GZAm83YgAurVApCNVf5mXrxPlJ",
-      "trip_id": "3Ng2UaVHBLqdfaL4s2wB5RzB4ZY",
+      "trip_id": "3NnNJrWdgehmCK4VRNrwmRXmUzG",
       "leg": "outbound"
     },
     "Outbound RDU -> GLA/EDI|2027-07-09|jetblue|economy|BOS|EDI|B6317, B673": {
@@ -1151,29 +1220,6 @@
       "trip_id": "3NjQupiLbsl4CDMUxFhubSXGLtj",
       "leg": "outbound"
     },
-    "Outbound RDU -> GLA/EDI|2027-07-09|smiles|economy|RDU|LHR|AA4765, AA106": {
-      "key": "Outbound RDU -> GLA/EDI|2027-07-09|smiles|economy|RDU|LHR|AA4765, AA106",
-      "search": "Outbound RDU -> GLA/EDI",
-      "date": "2027-07-09",
-      "source": "smiles",
-      "cabin": "economy",
-      "origin": "RDU",
-      "destination": "LHR",
-      "flight_numbers": "AA4765, AA106",
-      "carriers": "AA, AA",
-      "stops": 1,
-      "seats": 7,
-      "mileage": 71000,
-      "taxes": 0,
-      "taxes_currency": "USD",
-      "departs_at": "2027-07-09T12:08:00Z",
-      "arrives_at": "2027-07-10T07:40:00Z",
-      "total_duration_min": 872,
-      "layovers": [],
-      "availability_id": "3HqUgyUvOUQLHE18BQizKbGGnhf",
-      "trip_id": "3Ng1g0khbCVv38BdO8cb4Skl1N6",
-      "leg": "outbound"
-    },
     "Outbound RDU -> GLA/EDI|2027-07-09|smiles|economy|RDU|LHR|AA4765, AA100": {
       "key": "Outbound RDU -> GLA/EDI|2027-07-09|smiles|economy|RDU|LHR|AA4765, AA100",
       "search": "Outbound RDU -> GLA/EDI",
@@ -1195,6 +1241,29 @@
       "layovers": [],
       "availability_id": "3HqUgyUvOUQLHE18BQizKbGGnhf",
       "trip_id": "3Ng1g3C9TaJu8ZP2Pn0fr0vpKFR",
+      "leg": "outbound"
+    },
+    "Outbound RDU -> GLA/EDI|2027-07-09|smiles|economy|RDU|LHR|AA4765, AA106": {
+      "key": "Outbound RDU -> GLA/EDI|2027-07-09|smiles|economy|RDU|LHR|AA4765, AA106",
+      "search": "Outbound RDU -> GLA/EDI",
+      "date": "2027-07-09",
+      "source": "smiles",
+      "cabin": "economy",
+      "origin": "RDU",
+      "destination": "LHR",
+      "flight_numbers": "AA4765, AA106",
+      "carriers": "AA, AA",
+      "stops": 1,
+      "seats": 7,
+      "mileage": 71000,
+      "taxes": 0,
+      "taxes_currency": "USD",
+      "departs_at": "2027-07-09T12:08:00Z",
+      "arrives_at": "2027-07-10T07:40:00Z",
+      "total_duration_min": 872,
+      "layovers": [],
+      "availability_id": "3HqUgyUvOUQLHE18BQizKbGGnhf",
+      "trip_id": "3Ng1g0khbCVv38BdO8cb4Skl1N6",
       "leg": "outbound"
     },
     "Outbound RDU -> GLA/EDI|2027-07-09|smiles|economy|RDU|LHR|AA4431, AA106": {
@@ -1220,29 +1289,6 @@
       "trip_id": "3Ng1g14ArlFwQuDhlFl1jo9ginB",
       "leg": "outbound"
     },
-    "Outbound RDU -> GLA/EDI|2027-07-09|smiles|economy|RDU|LHR|AA3193, AA730": {
-      "key": "Outbound RDU -> GLA/EDI|2027-07-09|smiles|economy|RDU|LHR|AA3193, AA730",
-      "search": "Outbound RDU -> GLA/EDI",
-      "date": "2027-07-09",
-      "source": "smiles",
-      "cabin": "economy",
-      "origin": "RDU",
-      "destination": "LHR",
-      "flight_numbers": "AA3193, AA730",
-      "carriers": "AA, AA",
-      "stops": 1,
-      "seats": 7,
-      "mileage": 149000,
-      "taxes": 0,
-      "taxes_currency": "USD",
-      "departs_at": "2027-07-09T12:56:00Z",
-      "arrives_at": "2027-07-10T06:55:00Z",
-      "total_duration_min": 779,
-      "layovers": [],
-      "availability_id": "3HqUgyUvOUQLHE18BQizKbGGnhf",
-      "trip_id": "3Ng1g1OgVLRSXM7NVlH3CXZfXRg",
-      "leg": "outbound"
-    },
     "Outbound RDU -> GLA/EDI|2027-07-09|smiles|economy|RDU|LHR|AA3193, AA732": {
       "key": "Outbound RDU -> GLA/EDI|2027-07-09|smiles|economy|RDU|LHR|AA3193, AA732",
       "search": "Outbound RDU -> GLA/EDI",
@@ -1264,6 +1310,29 @@
       "layovers": [],
       "availability_id": "3HqUgyUvOUQLHE18BQizKbGGnhf",
       "trip_id": "3Ng1g1muR583Wg2qOb474PYiX7F",
+      "leg": "outbound"
+    },
+    "Outbound RDU -> GLA/EDI|2027-07-09|smiles|economy|RDU|LHR|AA3193, AA730": {
+      "key": "Outbound RDU -> GLA/EDI|2027-07-09|smiles|economy|RDU|LHR|AA3193, AA730",
+      "search": "Outbound RDU -> GLA/EDI",
+      "date": "2027-07-09",
+      "source": "smiles",
+      "cabin": "economy",
+      "origin": "RDU",
+      "destination": "LHR",
+      "flight_numbers": "AA3193, AA730",
+      "carriers": "AA, AA",
+      "stops": 1,
+      "seats": 7,
+      "mileage": 149000,
+      "taxes": 0,
+      "taxes_currency": "USD",
+      "departs_at": "2027-07-09T12:56:00Z",
+      "arrives_at": "2027-07-10T06:55:00Z",
+      "total_duration_min": 779,
+      "layovers": [],
+      "availability_id": "3HqUgyUvOUQLHE18BQizKbGGnhf",
+      "trip_id": "3Ng1g1OgVLRSXM7NVlH3CXZfXRg",
       "leg": "outbound"
     },
     "Outbound RDU -> GLA/EDI|2027-07-09|smiles|economy|RDU|LHR|AA2403, AA728": {
@@ -1358,29 +1427,6 @@
       "trip_id": "3NjQupIoCgBeXd3Mty3h3WzujuA",
       "leg": "outbound"
     },
-    "Outbound RDU -> GLA/EDI|2027-07-09|smiles|economy|RDU|LHR|AA5638, AA728": {
-      "key": "Outbound RDU -> GLA/EDI|2027-07-09|smiles|economy|RDU|LHR|AA5638, AA728",
-      "search": "Outbound RDU -> GLA/EDI",
-      "date": "2027-07-09",
-      "source": "smiles",
-      "cabin": "economy",
-      "origin": "RDU",
-      "destination": "LHR",
-      "flight_numbers": "AA5638, AA728",
-      "carriers": "AA, AA",
-      "stops": 1,
-      "seats": 7,
-      "mileage": 156000,
-      "taxes": 0,
-      "taxes_currency": "USD",
-      "departs_at": "2027-07-09T15:15:00Z",
-      "arrives_at": "2027-07-10T10:20:00Z",
-      "total_duration_min": 845,
-      "layovers": [],
-      "availability_id": "3HqUgyUvOUQLHE18BQizKbGGnhf",
-      "trip_id": "3MNCW5wIisqp3JO3XwB2Jz2Nl7b",
-      "leg": "outbound"
-    },
     "Outbound RDU -> GLA/EDI|2027-07-09|smiles|economy|RDU|LHR|AA5638, AA736": {
       "key": "Outbound RDU -> GLA/EDI|2027-07-09|smiles|economy|RDU|LHR|AA5638, AA736",
       "search": "Outbound RDU -> GLA/EDI",
@@ -1402,6 +1448,29 @@
       "layovers": [],
       "availability_id": "3HqUgyUvOUQLHE18BQizKbGGnhf",
       "trip_id": "3Ng1fzea5myQ4ya1Ss8t1mITok0",
+      "leg": "outbound"
+    },
+    "Outbound RDU -> GLA/EDI|2027-07-09|smiles|economy|RDU|LHR|AA5638, AA728": {
+      "key": "Outbound RDU -> GLA/EDI|2027-07-09|smiles|economy|RDU|LHR|AA5638, AA728",
+      "search": "Outbound RDU -> GLA/EDI",
+      "date": "2027-07-09",
+      "source": "smiles",
+      "cabin": "economy",
+      "origin": "RDU",
+      "destination": "LHR",
+      "flight_numbers": "AA5638, AA728",
+      "carriers": "AA, AA",
+      "stops": 1,
+      "seats": 7,
+      "mileage": 156000,
+      "taxes": 0,
+      "taxes_currency": "USD",
+      "departs_at": "2027-07-09T15:15:00Z",
+      "arrives_at": "2027-07-10T10:20:00Z",
+      "total_duration_min": 845,
+      "layovers": [],
+      "availability_id": "3HqUgyUvOUQLHE18BQizKbGGnhf",
+      "trip_id": "3MNCW5wIisqp3JO3XwB2Jz2Nl7b",
       "leg": "outbound"
     },
     "Outbound RDU -> GLA/EDI|2027-07-09|smiles|economy|RDU|LHR|AA2642, AA732": {
@@ -1496,29 +1565,6 @@
       "trip_id": "3MkeSe82o3wat2Jlxs4xF4Bdzjg",
       "leg": "outbound"
     },
-    "Outbound RDU -> GLA/EDI|2027-07-09|delta|economy|JFK|EDI|AF11, AF1486": {
-      "key": "Outbound RDU -> GLA/EDI|2027-07-09|delta|economy|JFK|EDI|AF11, AF1486",
-      "search": "Outbound RDU -> GLA/EDI",
-      "date": "2027-07-09",
-      "source": "delta",
-      "cabin": "economy",
-      "origin": "JFK",
-      "destination": "EDI",
-      "flight_numbers": "AF11, AF1486",
-      "carriers": "AF, AF",
-      "stops": 1,
-      "seats": 9,
-      "mileage": 63500,
-      "taxes": 2390,
-      "taxes_currency": "USD",
-      "departs_at": "2027-07-09T01:00:00Z",
-      "arrives_at": "2027-07-09T17:15:00Z",
-      "total_duration_min": 675,
-      "layovers": [],
-      "availability_id": "3HqUtMONV6g6k7yRtVLBxOrX4Ur",
-      "trip_id": "3NaThn6V55fyovkHIFypU9HvjYG",
-      "leg": "outbound"
-    },
     "Outbound RDU -> GLA/EDI|2027-07-09|delta|economy|JFK|EDI|KL646, KL925": {
       "key": "Outbound RDU -> GLA/EDI|2027-07-09|delta|economy|JFK|EDI|KL646, KL925",
       "search": "Outbound RDU -> GLA/EDI",
@@ -1563,6 +1609,52 @@
       "layovers": [],
       "availability_id": "3HqUtMONV6g6k7yRtVLBxOrX4Ur",
       "trip_id": "3MFKACYFfWyeh2LQzBi1924s0cm",
+      "leg": "outbound"
+    },
+    "Outbound RDU -> GLA/EDI|2027-07-09|jetblue|economy|JFK|EDI|B6618, B61079": {
+      "key": "Outbound RDU -> GLA/EDI|2027-07-09|jetblue|economy|JFK|EDI|B6618, B61079",
+      "search": "Outbound RDU -> GLA/EDI",
+      "date": "2027-07-09",
+      "source": "jetblue",
+      "cabin": "economy",
+      "origin": "JFK",
+      "destination": "EDI",
+      "flight_numbers": "B6618, B61079",
+      "carriers": "B6, B6",
+      "stops": 1,
+      "seats": 9,
+      "mileage": 64000,
+      "taxes": 560,
+      "taxes_currency": "USD",
+      "departs_at": "2027-07-09T15:20:00Z",
+      "arrives_at": "2027-07-10T09:35:00Z",
+      "total_duration_min": 795,
+      "layovers": [],
+      "availability_id": "3HqUZl9oO1SdU1WUUfm4kltCmfv",
+      "trip_id": "3MSv6Snqsvswx39XwS9BY6cqTgP",
+      "leg": "outbound"
+    },
+    "Outbound RDU -> GLA/EDI|2027-07-09|jetblue|economy|JFK|EDI|B6818, B61079": {
+      "key": "Outbound RDU -> GLA/EDI|2027-07-09|jetblue|economy|JFK|EDI|B6818, B61079",
+      "search": "Outbound RDU -> GLA/EDI",
+      "date": "2027-07-09",
+      "source": "jetblue",
+      "cabin": "economy",
+      "origin": "JFK",
+      "destination": "EDI",
+      "flight_numbers": "B6818, B61079",
+      "carriers": "B6, B6",
+      "stops": 1,
+      "seats": 9,
+      "mileage": 64000,
+      "taxes": 560,
+      "taxes_currency": "USD",
+      "departs_at": "2027-07-09T18:30:00Z",
+      "arrives_at": "2027-07-10T09:35:00Z",
+      "total_duration_min": 605,
+      "layovers": [],
+      "availability_id": "3HqUZl9oO1SdU1WUUfm4kltCmfv",
+      "trip_id": "3MSv6TFC8VvwTPsU03ZOLkz2w2R",
       "leg": "outbound"
     },
     "Outbound RDU -> GLA/EDI|2027-07-09|jetblue|economy|JFK|EDI|B673": {
@@ -1691,7 +1783,7 @@
       "flight_numbers": "FI455, FI821",
       "carriers": "FI",
       "stops": 1,
-      "seats": 2,
+      "seats": 6,
       "mileage": 50000,
       "taxes": 38179,
       "taxes_currency": "USD",
@@ -1749,6 +1841,29 @@
       "trip_id": "3MVnRtn215sMbinoxSlm1qj0Yzo",
       "leg": "return"
     },
+    "Return GLA/EDI -> RDU|2027-07-19|flyingblue|economy|EDI|JFK|AF1887, AF4": {
+      "key": "Return GLA/EDI -> RDU|2027-07-19|flyingblue|economy|EDI|JFK|AF1887, AF4",
+      "search": "Return GLA/EDI -> RDU",
+      "date": "2027-07-19",
+      "source": "flyingblue",
+      "cabin": "economy",
+      "origin": "EDI",
+      "destination": "JFK",
+      "flight_numbers": "AF1887, AF4",
+      "carriers": "AF, AF",
+      "stops": 1,
+      "seats": 9,
+      "mileage": 94500,
+      "taxes": 36099,
+      "taxes_currency": "USD",
+      "departs_at": "2027-07-19T05:40:00Z",
+      "arrives_at": "2027-07-19T12:45:00Z",
+      "total_duration_min": 725,
+      "layovers": [],
+      "availability_id": "3H1sxgL4zZNjsSyBkHXbQCNbc3G",
+      "trip_id": "3M3fF2Sm0caphAQR24kQy2TiTQj",
+      "leg": "return"
+    },
     "Return GLA/EDI -> RDU|2027-07-19|flyingblue|economy|EDI|JFK|KL924, KL645": {
       "key": "Return GLA/EDI -> RDU|2027-07-19|flyingblue|economy|EDI|JFK|KL924, KL645",
       "search": "Return GLA/EDI -> RDU",
@@ -1760,8 +1875,8 @@
       "flight_numbers": "KL924, KL645",
       "carriers": "KL, KL",
       "stops": 1,
-      "seats": 9,
-      "mileage": 78000,
+      "seats": 6,
+      "mileage": 64200,
       "taxes": 36089,
       "taxes_currency": "USD",
       "departs_at": "2027-07-19T09:20:00Z",
@@ -1784,7 +1899,7 @@
       "carriers": "KL, KL",
       "stops": 1,
       "seats": 9,
-      "mileage": 53000,
+      "mileage": 43200,
       "taxes": 36089,
       "taxes_currency": "USD",
       "departs_at": "2027-07-19T11:10:00Z",
@@ -1806,7 +1921,7 @@
       "flight_numbers": "KL926, KL643",
       "carriers": "KL, KL",
       "stops": 1,
-      "seats": 3,
+      "seats": 6,
       "mileage": 64200,
       "taxes": 36089,
       "taxes_currency": "USD",
@@ -1829,8 +1944,8 @@
       "flight_numbers": "AF1687, AF8",
       "carriers": "AF, AF",
       "stops": 1,
-      "seats": 5,
-      "mileage": 78000,
+      "seats": 4,
+      "mileage": 64200,
       "taxes": 36099,
       "taxes_currency": "USD",
       "departs_at": "2027-07-19T11:30:00Z",
@@ -1852,8 +1967,8 @@
       "flight_numbers": "AF1387, AF10",
       "carriers": "AF, AF",
       "stops": 1,
-      "seats": 9,
-      "mileage": 78000,
+      "seats": 6,
+      "mileage": 53000,
       "taxes": 36099,
       "taxes_currency": "USD",
       "departs_at": "2027-07-19T14:15:00Z",
@@ -1875,7 +1990,7 @@
       "flight_numbers": "KL926, KL621",
       "carriers": "KL, KL",
       "stops": 1,
-      "seats": 9,
+      "seats": 4,
       "mileage": 98700,
       "taxes": 36089,
       "taxes_currency": "USD",
@@ -1921,7 +2036,7 @@
       "flight_numbers": "AC807, UA3460",
       "carriers": "AC, UA",
       "stops": 1,
-      "seats": 5,
+      "seats": 3,
       "mileage": 59836,
       "taxes": 35300,
       "taxes_currency": "CAD",
@@ -1956,29 +2071,6 @@
       "trip_id": "3H9zCMw05h9FLk7p93pvjOzGsxt",
       "leg": "return"
     },
-    "Return GLA/EDI -> RDU|2027-07-19|aeroplan|economy|EDI|EWR|AC807, AC8880": {
-      "key": "Return GLA/EDI -> RDU|2027-07-19|aeroplan|economy|EDI|EWR|AC807, AC8880",
-      "search": "Return GLA/EDI -> RDU",
-      "date": "2027-07-19",
-      "source": "aeroplan",
-      "cabin": "economy",
-      "origin": "EDI",
-      "destination": "EWR",
-      "flight_numbers": "AC807, AC8880",
-      "carriers": "AC",
-      "stops": 1,
-      "seats": 9,
-      "mileage": 62065,
-      "taxes": 31400,
-      "taxes_currency": "CAD",
-      "departs_at": "2027-07-19T09:00:00Z",
-      "arrives_at": "2027-07-19T18:11:00Z",
-      "total_duration_min": 851,
-      "layovers": [],
-      "availability_id": "3H9zCNwlFhpwnRW31aa59p13ga8",
-      "trip_id": "3H9zCHRKEk5Yfc2oUQPjWZLKkTc",
-      "leg": "return"
-    },
     "Return GLA/EDI -> RDU|2027-07-19|aeroplan|economy|EDI|EWR|AC807, AC8882": {
       "key": "Return GLA/EDI -> RDU|2027-07-19|aeroplan|economy|EDI|EWR|AC807, AC8882",
       "search": "Return GLA/EDI -> RDU",
@@ -2000,6 +2092,29 @@
       "layovers": [],
       "availability_id": "3H9zCNwlFhpwnRW31aa59p13ga8",
       "trip_id": "3H9zCMBxQf3jjZkwl8BOlg1Cvch",
+      "leg": "return"
+    },
+    "Return GLA/EDI -> RDU|2027-07-19|aeroplan|economy|EDI|EWR|AC807, AC8880": {
+      "key": "Return GLA/EDI -> RDU|2027-07-19|aeroplan|economy|EDI|EWR|AC807, AC8880",
+      "search": "Return GLA/EDI -> RDU",
+      "date": "2027-07-19",
+      "source": "aeroplan",
+      "cabin": "economy",
+      "origin": "EDI",
+      "destination": "EWR",
+      "flight_numbers": "AC807, AC8880",
+      "carriers": "AC",
+      "stops": 1,
+      "seats": 9,
+      "mileage": 62065,
+      "taxes": 31400,
+      "taxes_currency": "CAD",
+      "departs_at": "2027-07-19T09:00:00Z",
+      "arrives_at": "2027-07-19T18:11:00Z",
+      "total_duration_min": 851,
+      "layovers": [],
+      "availability_id": "3H9zCNwlFhpwnRW31aa59p13ga8",
+      "trip_id": "3H9zCHRKEk5Yfc2oUQPjWZLKkTc",
       "leg": "return"
     },
     "Return GLA/EDI -> RDU|2027-07-19|aeroplan|economy|EDI|EWR|AC937, AC8498": {
@@ -2025,29 +2140,6 @@
       "trip_id": "3H9zCIrb4IdXCQdY4RTNeaiPAaK",
       "leg": "return"
     },
-    "Return GLA/EDI -> RDU|2027-07-19|aeroplan|economy|EDI|EWR|AC937, AC8500": {
-      "key": "Return GLA/EDI -> RDU|2027-07-19|aeroplan|economy|EDI|EWR|AC937, AC8500",
-      "search": "Return GLA/EDI -> RDU",
-      "date": "2027-07-19",
-      "source": "aeroplan",
-      "cabin": "economy",
-      "origin": "EDI",
-      "destination": "EWR",
-      "flight_numbers": "AC937, AC8500",
-      "carriers": "AC",
-      "stops": 1,
-      "seats": 9,
-      "mileage": 62065,
-      "taxes": 30730,
-      "taxes_currency": "CAD",
-      "departs_at": "2027-07-19T09:15:00Z",
-      "arrives_at": "2027-07-19T20:03:00Z",
-      "total_duration_min": 948,
-      "layovers": [],
-      "availability_id": "3H9zCNwlFhpwnRW31aa59p13ga8",
-      "trip_id": "3H9zCJnvgYTGGJk9ICGlg3ycMtx",
-      "leg": "return"
-    },
     "Return GLA/EDI -> RDU|2027-07-19|aeroplan|economy|EDI|EWR|AC937, AC8496": {
       "key": "Return GLA/EDI -> RDU|2027-07-19|aeroplan|economy|EDI|EWR|AC937, AC8496",
       "search": "Return GLA/EDI -> RDU",
@@ -2069,6 +2161,29 @@
       "layovers": [],
       "availability_id": "3H9zCNwlFhpwnRW31aa59p13ga8",
       "trip_id": "3H9zCOhCieT6CW51TABECdCmcRs",
+      "leg": "return"
+    },
+    "Return GLA/EDI -> RDU|2027-07-19|aeroplan|economy|EDI|EWR|AC937, AC8500": {
+      "key": "Return GLA/EDI -> RDU|2027-07-19|aeroplan|economy|EDI|EWR|AC937, AC8500",
+      "search": "Return GLA/EDI -> RDU",
+      "date": "2027-07-19",
+      "source": "aeroplan",
+      "cabin": "economy",
+      "origin": "EDI",
+      "destination": "EWR",
+      "flight_numbers": "AC937, AC8500",
+      "carriers": "AC",
+      "stops": 1,
+      "seats": 9,
+      "mileage": 62065,
+      "taxes": 30730,
+      "taxes_currency": "CAD",
+      "departs_at": "2027-07-19T09:15:00Z",
+      "arrives_at": "2027-07-19T20:03:00Z",
+      "total_duration_min": 948,
+      "layovers": [],
+      "availability_id": "3H9zCNwlFhpwnRW31aa59p13ga8",
+      "trip_id": "3H9zCJnvgYTGGJk9ICGlg3ycMtx",
       "leg": "return"
     },
     "Return GLA/EDI -> RDU|2027-07-19|alaska|economy|EDI|JFK|EI3251, EI105": {
@@ -2232,29 +2347,6 @@
       "trip_id": "3IGxtoy8muyKERTKfYwWDDFQwTB",
       "leg": "return"
     },
-    "Return GLA/EDI -> RDU|2027-07-19|alaska|economy|EDI|JFK|EI3253, EI109": {
-      "key": "Return GLA/EDI -> RDU|2027-07-19|alaska|economy|EDI|JFK|EI3253, EI109",
-      "search": "Return GLA/EDI -> RDU",
-      "date": "2027-07-19",
-      "source": "alaska",
-      "cabin": "economy",
-      "origin": "EDI",
-      "destination": "JFK",
-      "flight_numbers": "EI3253, EI109",
-      "carriers": "EI",
-      "stops": 1,
-      "seats": 4,
-      "mileage": 87500,
-      "taxes": 22369,
-      "taxes_currency": "USD",
-      "departs_at": "2027-07-19T12:15:00Z",
-      "arrives_at": "2027-07-19T22:25:00Z",
-      "total_duration_min": 910,
-      "layovers": [],
-      "availability_id": "3HIFGDDroSqW37rfANFWkZnP8F1",
-      "trip_id": "3IGxtm8LnoUlyTeqGc3GIx5aNU7",
-      "leg": "return"
-    },
     "Return GLA/EDI -> RDU|2027-07-19|alaska|economy|EDI|JFK|EI3253, EI107": {
       "key": "Return GLA/EDI -> RDU|2027-07-19|alaska|economy|EDI|JFK|EI3253, EI107",
       "search": "Return GLA/EDI -> RDU",
@@ -2278,27 +2370,27 @@
       "trip_id": "3Kmc0OT9l5hiGH3CqCzLAKjkfZR",
       "leg": "return"
     },
-    "Return GLA/EDI -> RDU|2027-07-19|alaska|economy|EDI|JFK|EI3255, EI109": {
-      "key": "Return GLA/EDI -> RDU|2027-07-19|alaska|economy|EDI|JFK|EI3255, EI109",
+    "Return GLA/EDI -> RDU|2027-07-19|alaska|economy|EDI|JFK|EI3253, EI109": {
+      "key": "Return GLA/EDI -> RDU|2027-07-19|alaska|economy|EDI|JFK|EI3253, EI109",
       "search": "Return GLA/EDI -> RDU",
       "date": "2027-07-19",
       "source": "alaska",
       "cabin": "economy",
       "origin": "EDI",
       "destination": "JFK",
-      "flight_numbers": "EI3255, EI109",
+      "flight_numbers": "EI3253, EI109",
       "carriers": "EI",
       "stops": 1,
       "seats": 4,
       "mileage": 87500,
       "taxes": 22369,
       "taxes_currency": "USD",
-      "departs_at": "2027-07-19T13:25:00Z",
+      "departs_at": "2027-07-19T12:15:00Z",
       "arrives_at": "2027-07-19T22:25:00Z",
-      "total_duration_min": 840,
+      "total_duration_min": 910,
       "layovers": [],
       "availability_id": "3HIFGDDroSqW37rfANFWkZnP8F1",
-      "trip_id": "3IGxtn9rGlTB0OpievrH1IUInQt",
+      "trip_id": "3IGxtm8LnoUlyTeqGc3GIx5aNU7",
       "leg": "return"
     },
     "Return GLA/EDI -> RDU|2027-07-19|alaska|economy|EDI|JFK|EI3255, EI107": {
@@ -2322,6 +2414,29 @@
       "layovers": [],
       "availability_id": "3HIFGDDroSqW37rfANFWkZnP8F1",
       "trip_id": "3Kmc0JM7lka5tatl1Zku09Qiepy",
+      "leg": "return"
+    },
+    "Return GLA/EDI -> RDU|2027-07-19|alaska|economy|EDI|JFK|EI3255, EI109": {
+      "key": "Return GLA/EDI -> RDU|2027-07-19|alaska|economy|EDI|JFK|EI3255, EI109",
+      "search": "Return GLA/EDI -> RDU",
+      "date": "2027-07-19",
+      "source": "alaska",
+      "cabin": "economy",
+      "origin": "EDI",
+      "destination": "JFK",
+      "flight_numbers": "EI3255, EI109",
+      "carriers": "EI",
+      "stops": 1,
+      "seats": 4,
+      "mileage": 87500,
+      "taxes": 22369,
+      "taxes_currency": "USD",
+      "departs_at": "2027-07-19T13:25:00Z",
+      "arrives_at": "2027-07-19T22:25:00Z",
+      "total_duration_min": 840,
+      "layovers": [],
+      "availability_id": "3HIFGDDroSqW37rfANFWkZnP8F1",
+      "trip_id": "3IGxtn9rGlTB0OpievrH1IUInQt",
       "leg": "return"
     },
     "Return GLA/EDI -> RDU|2027-07-19|alaska|economy|EDI|JFK|EI3257, EI109": {
@@ -2565,7 +2680,7 @@
       "flight_numbers": "FI419, FI821",
       "carriers": "FI",
       "stops": 1,
-      "seats": 2,
+      "seats": 3,
       "mileage": 50000,
       "taxes": 22869,
       "taxes_currency": "USD",
@@ -2600,29 +2715,6 @@
       "trip_id": "3IGann88arl6uP3jIO4OUyJN138",
       "leg": "return"
     },
-    "Return GLA/EDI -> RDU|2027-07-19|united|economy|DUB|RDU|UA311, UA2344": {
-      "key": "Return GLA/EDI -> RDU|2027-07-19|united|economy|DUB|RDU|UA311, UA2344",
-      "search": "Return GLA/EDI -> RDU",
-      "date": "2027-07-19",
-      "source": "united",
-      "cabin": "economy",
-      "origin": "DUB",
-      "destination": "RDU",
-      "flight_numbers": "UA311, UA2344",
-      "carriers": "UA, UA",
-      "stops": 1,
-      "seats": 9,
-      "mileage": 61700,
-      "taxes": 5119,
-      "taxes_currency": "USD",
-      "departs_at": "2027-07-19T08:50:00Z",
-      "arrives_at": "2027-07-19T18:58:00Z",
-      "total_duration_min": 908,
-      "layovers": [],
-      "availability_id": "3HzEdQ8U2BNCEFfNZfgJFEDa0IE",
-      "trip_id": "3IyLn5g9ia77g8SMbIN9U8cAc2G",
-      "leg": "return"
-    },
     "Return GLA/EDI -> RDU|2027-07-19|united|economy|DUB|RDU|UA311, UA2382": {
       "key": "Return GLA/EDI -> RDU|2027-07-19|united|economy|DUB|RDU|UA311, UA2382",
       "search": "Return GLA/EDI -> RDU",
@@ -2644,6 +2736,29 @@
       "layovers": [],
       "availability_id": "3HzEdQ8U2BNCEFfNZfgJFEDa0IE",
       "trip_id": "3IJqI5n83tOxHDw7fr7aTMEkGNa",
+      "leg": "return"
+    },
+    "Return GLA/EDI -> RDU|2027-07-19|united|economy|DUB|RDU|UA311, UA2344": {
+      "key": "Return GLA/EDI -> RDU|2027-07-19|united|economy|DUB|RDU|UA311, UA2344",
+      "search": "Return GLA/EDI -> RDU",
+      "date": "2027-07-19",
+      "source": "united",
+      "cabin": "economy",
+      "origin": "DUB",
+      "destination": "RDU",
+      "flight_numbers": "UA311, UA2344",
+      "carriers": "UA, UA",
+      "stops": 1,
+      "seats": 9,
+      "mileage": 61700,
+      "taxes": 5119,
+      "taxes_currency": "USD",
+      "departs_at": "2027-07-19T08:50:00Z",
+      "arrives_at": "2027-07-19T18:58:00Z",
+      "total_duration_min": 908,
+      "layovers": [],
+      "availability_id": "3HzEdQ8U2BNCEFfNZfgJFEDa0IE",
+      "trip_id": "3IyLn5g9ia77g8SMbIN9U8cAc2G",
       "leg": "return"
     },
     "Return GLA/EDI -> RDU|2027-07-19|united|economy|DUB|RDU|UA311, UA1357": {
@@ -2715,29 +2830,6 @@
       "trip_id": "3MhXLNQDIKZtaEJBe4Xq6Gowabx",
       "leg": "return"
     },
-    "Return GLA/EDI -> RDU|2027-07-19|united|economy|DUB|RDU|UA229, UA2344": {
-      "key": "Return GLA/EDI -> RDU|2027-07-19|united|economy|DUB|RDU|UA229, UA2344",
-      "search": "Return GLA/EDI -> RDU",
-      "date": "2027-07-19",
-      "source": "united",
-      "cabin": "economy",
-      "origin": "DUB",
-      "destination": "RDU",
-      "flight_numbers": "UA229, UA2344",
-      "carriers": "UA, UA",
-      "stops": 1,
-      "seats": 9,
-      "mileage": 61700,
-      "taxes": 5119,
-      "taxes_currency": "USD",
-      "departs_at": "2027-07-19T12:30:00Z",
-      "arrives_at": "2027-07-19T18:58:00Z",
-      "total_duration_min": 688,
-      "layovers": [],
-      "availability_id": "3HzEdQ8U2BNCEFfNZfgJFEDa0IE",
-      "trip_id": "3IyLnBD9x0i1bEN3GkxDw5nYnrN",
-      "leg": "return"
-    },
     "Return GLA/EDI -> RDU|2027-07-19|united|economy|DUB|RDU|UA229, UA2382": {
       "key": "Return GLA/EDI -> RDU|2027-07-19|united|economy|DUB|RDU|UA229, UA2382",
       "search": "Return GLA/EDI -> RDU",
@@ -2761,6 +2853,29 @@
       "trip_id": "3IJqI2wbS8Bcq9IG6b7uEzJPOjg",
       "leg": "return"
     },
+    "Return GLA/EDI -> RDU|2027-07-19|united|economy|DUB|RDU|UA229, UA2344": {
+      "key": "Return GLA/EDI -> RDU|2027-07-19|united|economy|DUB|RDU|UA229, UA2344",
+      "search": "Return GLA/EDI -> RDU",
+      "date": "2027-07-19",
+      "source": "united",
+      "cabin": "economy",
+      "origin": "DUB",
+      "destination": "RDU",
+      "flight_numbers": "UA229, UA2344",
+      "carriers": "UA, UA",
+      "stops": 1,
+      "seats": 9,
+      "mileage": 61700,
+      "taxes": 5119,
+      "taxes_currency": "USD",
+      "departs_at": "2027-07-19T12:30:00Z",
+      "arrives_at": "2027-07-19T18:58:00Z",
+      "total_duration_min": 688,
+      "layovers": [],
+      "availability_id": "3HzEdQ8U2BNCEFfNZfgJFEDa0IE",
+      "trip_id": "3IyLnBD9x0i1bEN3GkxDw5nYnrN",
+      "leg": "return"
+    },
     "Return GLA/EDI -> RDU|2027-07-19|united|economy|EDI|IAD|UA37, UA1784": {
       "key": "Return GLA/EDI -> RDU|2027-07-19|united|economy|EDI|IAD|UA37, UA1784",
       "search": "Return GLA/EDI -> RDU",
@@ -2782,29 +2897,6 @@
       "layovers": [],
       "availability_id": "3I1QdVXyJk33r39x1ZJGjRfNhcU",
       "trip_id": "3IA2ibHZt0aZnG5nGNLKUG2BrNg",
-      "leg": "return"
-    },
-    "Return GLA/EDI -> RDU|2027-07-19|jetblue|economy|EDI|JFK|B672": {
-      "key": "Return GLA/EDI -> RDU|2027-07-19|jetblue|economy|EDI|JFK|B672",
-      "search": "Return GLA/EDI -> RDU",
-      "date": "2027-07-19",
-      "source": "jetblue",
-      "cabin": "economy",
-      "origin": "EDI",
-      "destination": "JFK",
-      "flight_numbers": "B672",
-      "carriers": "B6",
-      "stops": 0,
-      "seats": 2,
-      "mileage": 65000,
-      "taxes": 14568,
-      "taxes_currency": "GBP",
-      "departs_at": "2027-07-19T11:30:00Z",
-      "arrives_at": "2027-07-19T14:15:00Z",
-      "total_duration_min": 465,
-      "layovers": [],
-      "availability_id": "3IFcrCntdFORRqoIKOimsulIXwb",
-      "trip_id": "3MTg6qD38uJo5EEwE1FS0qERAVz",
       "leg": "return"
     },
     "Return GLA/EDI -> RDU|2027-07-19|jetblue|economy|EDI|BOS|B672, B61318": {
@@ -2876,29 +2968,6 @@
       "trip_id": "3Ifgl3RczVurN4RykkHJ1xDx7YR",
       "leg": "return"
     },
-    "Return GLA/EDI -> RDU|2027-07-19|smiles|economy|LHR|RDU|AA729, AA5638": {
-      "key": "Return GLA/EDI -> RDU|2027-07-19|smiles|economy|LHR|RDU|AA729, AA5638",
-      "search": "Return GLA/EDI -> RDU",
-      "date": "2027-07-19",
-      "source": "smiles",
-      "cabin": "economy",
-      "origin": "LHR",
-      "destination": "RDU",
-      "flight_numbers": "AA729, AA5638",
-      "carriers": "AA, AA",
-      "stops": 1,
-      "seats": 7,
-      "mileage": 251000,
-      "taxes": 0,
-      "taxes_currency": "USD",
-      "departs_at": "2027-07-19T08:20:00Z",
-      "arrives_at": "2027-07-19T14:45:00Z",
-      "total_duration_min": 685,
-      "layovers": [],
-      "availability_id": "3IKI0jKitKZXIbp1WI9eLuZlNhB",
-      "trip_id": "3IMtLw2mLGJeT1CBEDOPoqS9BOM",
-      "leg": "return"
-    },
     "Return GLA/EDI -> RDU|2027-07-19|smiles|economy|LHR|RDU|AA729, AA5590": {
       "key": "Return GLA/EDI -> RDU|2027-07-19|smiles|economy|LHR|RDU|AA729, AA5590",
       "search": "Return GLA/EDI -> RDU",
@@ -2920,6 +2989,29 @@
       "layovers": [],
       "availability_id": "3IKI0jKitKZXIbp1WI9eLuZlNhB",
       "trip_id": "3IMtLyv4r4kesE5OoL2dhXaLymW",
+      "leg": "return"
+    },
+    "Return GLA/EDI -> RDU|2027-07-19|smiles|economy|LHR|RDU|AA729, AA5638": {
+      "key": "Return GLA/EDI -> RDU|2027-07-19|smiles|economy|LHR|RDU|AA729, AA5638",
+      "search": "Return GLA/EDI -> RDU",
+      "date": "2027-07-19",
+      "source": "smiles",
+      "cabin": "economy",
+      "origin": "LHR",
+      "destination": "RDU",
+      "flight_numbers": "AA729, AA5638",
+      "carriers": "AA, AA",
+      "stops": 1,
+      "seats": 7,
+      "mileage": 251000,
+      "taxes": 0,
+      "taxes_currency": "USD",
+      "departs_at": "2027-07-19T08:20:00Z",
+      "arrives_at": "2027-07-19T14:45:00Z",
+      "total_duration_min": 685,
+      "layovers": [],
+      "availability_id": "3IKI0jKitKZXIbp1WI9eLuZlNhB",
+      "trip_id": "3IMtLw2mLGJeT1CBEDOPoqS9BOM",
       "leg": "return"
     },
     "Return GLA/EDI -> RDU|2027-07-19|smiles|economy|LHR|RDU|AA51, AA542": {
@@ -3014,29 +3106,6 @@
       "trip_id": "3IMtLxqF11Ytr4BjO9tFzousRAX",
       "leg": "return"
     },
-    "Return GLA/EDI -> RDU|2027-07-19|smiles|economy|LHR|RDU|AA101, AA4668": {
-      "key": "Return GLA/EDI -> RDU|2027-07-19|smiles|economy|LHR|RDU|AA101, AA4668",
-      "search": "Return GLA/EDI -> RDU",
-      "date": "2027-07-19",
-      "source": "smiles",
-      "cabin": "economy",
-      "origin": "LHR",
-      "destination": "RDU",
-      "flight_numbers": "AA101, AA4668",
-      "carriers": "AA, AA",
-      "stops": 1,
-      "seats": 7,
-      "mileage": 254000,
-      "taxes": 0,
-      "taxes_currency": "USD",
-      "departs_at": "2027-07-19T09:15:00Z",
-      "arrives_at": "2027-07-19T18:43:00Z",
-      "total_duration_min": 868,
-      "layovers": [],
-      "availability_id": "3IKI0jKitKZXIbp1WI9eLuZlNhB",
-      "trip_id": "3IMtLw2iHQLuatHMZtyjsw4gc3Y",
-      "leg": "return"
-    },
     "Return GLA/EDI -> RDU|2027-07-19|smiles|economy|LHR|RDU|AA101, AA1474": {
       "key": "Return GLA/EDI -> RDU|2027-07-19|smiles|economy|LHR|RDU|AA101, AA1474",
       "search": "Return GLA/EDI -> RDU",
@@ -3058,6 +3127,29 @@
       "layovers": [],
       "availability_id": "3IKI0jKitKZXIbp1WI9eLuZlNhB",
       "trip_id": "3Ni1ak5MbcrK3QEqfUNjnfIqEHN",
+      "leg": "return"
+    },
+    "Return GLA/EDI -> RDU|2027-07-19|smiles|economy|LHR|RDU|AA101, AA4668": {
+      "key": "Return GLA/EDI -> RDU|2027-07-19|smiles|economy|LHR|RDU|AA101, AA4668",
+      "search": "Return GLA/EDI -> RDU",
+      "date": "2027-07-19",
+      "source": "smiles",
+      "cabin": "economy",
+      "origin": "LHR",
+      "destination": "RDU",
+      "flight_numbers": "AA101, AA4668",
+      "carriers": "AA, AA",
+      "stops": 1,
+      "seats": 7,
+      "mileage": 254000,
+      "taxes": 0,
+      "taxes_currency": "USD",
+      "departs_at": "2027-07-19T09:15:00Z",
+      "arrives_at": "2027-07-19T18:43:00Z",
+      "total_duration_min": 868,
+      "layovers": [],
+      "availability_id": "3IKI0jKitKZXIbp1WI9eLuZlNhB",
+      "trip_id": "3IMtLw2iHQLuatHMZtyjsw4gc3Y",
       "leg": "return"
     },
     "Return GLA/EDI -> RDU|2027-07-19|smiles|economy|LHR|RDU|AA731, AA2615": {
@@ -3416,14 +3508,14 @@
     "Outbound RDU -> GLA/EDI|2027-07-09|qatar|economy|RDU|LHR": 20750,
     "Outbound RDU -> GLA/EDI|2027-07-09|flyingblue|economy|BOS|EDI": 37000,
     "Outbound RDU -> GLA/EDI|2027-07-09|flyingblue|economy|JFK|EDI": 25000,
-    "Outbound RDU -> GLA/EDI|2027-07-09|flyingblue|economy|ATL|EDI": 42500,
+    "Outbound RDU -> GLA/EDI|2027-07-09|flyingblue|economy|ATL|EDI": 49500,
     "Outbound RDU -> GLA/EDI|2027-07-09|jetblue|economy|BOS|EDI": 59100,
     "Outbound RDU -> GLA/EDI|2027-07-09|smiles|economy|RDU|LHR": 71000,
     "Outbound RDU -> GLA/EDI|2027-07-09|delta|economy|JFK|EDI": 63500,
     "Outbound RDU -> GLA/EDI|2027-07-09|jetblue|economy|JFK|EDI": 56900,
     "Return GLA/EDI -> RDU|2027-07-19|alaska|economy|LHR|RDU": 50000,
     "Return GLA/EDI -> RDU|2027-07-19|flyingblue|economy|EDI|BOS": 65300,
-    "Return GLA/EDI -> RDU|2027-07-19|flyingblue|economy|EDI|JFK": 53000,
+    "Return GLA/EDI -> RDU|2027-07-19|flyingblue|economy|EDI|JFK": 43200,
     "Return GLA/EDI -> RDU|2027-07-19|flyingblue|economy|EDI|ATL": 98700,
     "Return GLA/EDI -> RDU|2027-07-19|aeroplan|economy|EDI|EWR": 59836,
     "Return GLA/EDI -> RDU|2027-07-19|alaska|economy|EDI|JFK": 87500,
@@ -3431,7 +3523,6 @@
     "Return GLA/EDI -> RDU|2027-07-19|alaska|economy|DUB|RDU": 27500,
     "Return GLA/EDI -> RDU|2027-07-19|united|economy|DUB|RDU": 61700,
     "Return GLA/EDI -> RDU|2027-07-19|united|economy|EDI|IAD": 62700,
-    "Return GLA/EDI -> RDU|2027-07-19|jetblue|economy|EDI|JFK": 65000,
     "Return GLA/EDI -> RDU|2027-07-19|jetblue|economy|EDI|BOS": 83700,
     "Return GLA/EDI -> RDU|2027-07-19|smiles|economy|LHR|RDU": 131000
   },
@@ -3487,7 +3578,7 @@
       "lowest": {
         "leg": "return",
         "cabin": "economy",
-        "price": 951,
+        "price": 952,
         "origin": "EDI",
         "destination": "RDU",
         "departs_at": "2027-07-19 11:30",
@@ -3537,7 +3628,7 @@
         "origin": "RDU",
         "destination": "GLA",
         "departs_at": "2027-07-09 15:40",
-        "arrives_at": "2027-07-10 16:10",
+        "arrives_at": "2027-07-10 16:30",
         "airlines": [
           "Discover Airlines",
           "Lufthansa"
@@ -3547,31 +3638,31 @@
         "layovers": [
           {
             "airport": "FRA",
-            "hours": 9.25
+            "hours": 9.58
           }
         ],
-        "total_duration_min": 1170
+        "total_duration_min": 1190
       },
       "lowest_clean": {
         "leg": "roundtrip",
         "cabin": "economy",
-        "price": 1306,
+        "price": 1330,
         "origin": "RDU",
         "destination": "EDI",
-        "departs_at": "2027-07-09 16:10",
-        "arrives_at": "2027-07-10 07:40",
+        "departs_at": "2027-07-09 16:40",
+        "arrives_at": "2027-07-10 07:20",
         "airlines": [
-          "Air Canada"
+          "Lufthansa"
         ],
-        "flight_numbers": "AC 8672, AC 936",
+        "flight_numbers": "LH 9549, LH 9455",
         "stops": 1,
         "layovers": [
           {
-            "airport": "YUL",
-            "hours": 2.05
+            "airport": "YYZ",
+            "hours": 1.08
           }
         ],
-        "total_duration_min": 630
+        "total_duration_min": 580
       },
       "count": 11,
       "error": null
@@ -3580,7 +3671,7 @@
       "lowest": {
         "leg": "outbound",
         "cabin": "business",
-        "price": 2932,
+        "price": 2335,
         "origin": "RDU",
         "destination": "EDI",
         "departs_at": "2027-07-09 20:30",
@@ -3603,98 +3694,6 @@
         "cabin": "business",
         "price": 3754,
         "origin": "RDU",
-        "destination": "EDI",
-        "departs_at": "2027-07-09 20:25",
-        "arrives_at": "2027-07-10 11:40",
-        "airlines": [
-          "Aer Lingus"
-        ],
-        "flight_numbers": "EI 84, EI 3252",
-        "stops": 1,
-        "layovers": [
-          {
-            "airport": "DUB",
-            "hours": 1.58
-          }
-        ],
-        "total_duration_min": 615
-      },
-      "count": 10,
-      "error": null
-    },
-    "return|business": {
-      "lowest": {
-        "leg": "return",
-        "cabin": "business",
-        "price": 2537,
-        "origin": "EDI",
-        "destination": "RDU",
-        "departs_at": "2027-07-19 17:50",
-        "arrives_at": "2027-07-20 13:45",
-        "airlines": [
-          "Lufthansa"
-        ],
-        "flight_numbers": "LH 963, LH 408",
-        "stops": 1,
-        "layovers": [
-          {
-            "airport": "FRA",
-            "hours": 13.58
-          }
-        ],
-        "total_duration_min": 1495
-      },
-      "lowest_clean": {
-        "leg": "return",
-        "cabin": "business",
-        "price": 2754,
-        "origin": "EDI",
-        "destination": "RDU",
-        "departs_at": "2027-07-19 09:15",
-        "arrives_at": "2027-07-19 15:29",
-        "airlines": [
-          "Air Canada"
-        ],
-        "flight_numbers": "AC 937, AC 8671",
-        "stops": 1,
-        "layovers": [
-          {
-            "airport": "YUL",
-            "hours": 2.08
-          }
-        ],
-        "total_duration_min": 674
-      },
-      "count": 12,
-      "error": null
-    },
-    "roundtrip|business": {
-      "lowest": {
-        "leg": "roundtrip",
-        "cabin": "business",
-        "price": 5729,
-        "origin": "RDU",
-        "destination": "EDI",
-        "departs_at": "2027-07-09 15:40",
-        "arrives_at": "2027-07-10 12:20",
-        "airlines": [
-          "Lufthansa"
-        ],
-        "flight_numbers": "LH 409, LH 960",
-        "stops": 1,
-        "layovers": [
-          {
-            "airport": "FRA",
-            "hours": 5.42
-          }
-        ],
-        "total_duration_min": 940
-      },
-      "lowest_clean": {
-        "leg": "roundtrip",
-        "cabin": "business",
-        "price": 6279,
-        "origin": "RDU",
         "destination": "GLA",
         "departs_at": "2027-07-09 20:25",
         "arrives_at": "2027-07-10 11:30",
@@ -3712,6 +3711,98 @@
         "total_duration_min": 605
       },
       "count": 10,
+      "error": null
+    },
+    "return|business": {
+      "lowest": {
+        "leg": "return",
+        "cabin": "business",
+        "price": 2755,
+        "origin": "EDI",
+        "destination": "RDU",
+        "departs_at": "2027-07-19 09:15",
+        "arrives_at": "2027-07-19 15:29",
+        "airlines": [
+          "Air Canada"
+        ],
+        "flight_numbers": "AC 937, AC 8671",
+        "stops": 1,
+        "layovers": [
+          {
+            "airport": "YUL",
+            "hours": 2.08
+          }
+        ],
+        "total_duration_min": 674
+      },
+      "lowest_clean": {
+        "leg": "return",
+        "cabin": "business",
+        "price": 2755,
+        "origin": "EDI",
+        "destination": "RDU",
+        "departs_at": "2027-07-19 09:15",
+        "arrives_at": "2027-07-19 15:29",
+        "airlines": [
+          "Air Canada"
+        ],
+        "flight_numbers": "AC 937, AC 8671",
+        "stops": 1,
+        "layovers": [
+          {
+            "airport": "YUL",
+            "hours": 2.08
+          }
+        ],
+        "total_duration_min": 674
+      },
+      "count": 9,
+      "error": null
+    },
+    "roundtrip|business": {
+      "lowest": {
+        "leg": "roundtrip",
+        "cabin": "business",
+        "price": 5562,
+        "origin": "RDU",
+        "destination": "GLA",
+        "departs_at": "2027-07-09 20:25",
+        "arrives_at": "2027-07-10 12:50",
+        "airlines": [
+          "Aer Lingus"
+        ],
+        "flight_numbers": "EI 84, EI 3224",
+        "stops": 1,
+        "layovers": [
+          {
+            "airport": "DUB",
+            "hours": 2.75
+          }
+        ],
+        "total_duration_min": 685
+      },
+      "lowest_clean": {
+        "leg": "roundtrip",
+        "cabin": "business",
+        "price": 5562,
+        "origin": "RDU",
+        "destination": "GLA",
+        "departs_at": "2027-07-09 20:25",
+        "arrives_at": "2027-07-10 12:50",
+        "airlines": [
+          "Aer Lingus"
+        ],
+        "flight_numbers": "EI 84, EI 3224",
+        "stops": 1,
+        "layovers": [
+          {
+            "airport": "DUB",
+            "hours": 2.75
+          }
+        ],
+        "total_duration_min": 685
+      },
+      "count": 11,
       "error": null
     }
   },
@@ -6464,21 +6555,6 @@
   },
   "history": [
     {
-      "at": "2026-09-20T14:18:59.745963+00:00",
-      "n_options": 87,
-      "n_new": 0,
-      "n_gone": 1,
-      "n_drops": 0,
-      "cash_lowest": {
-        "outbound|economy": 444,
-        "return|economy": 943,
-        "roundtrip|economy": 1087,
-        "outbound|business": 2623,
-        "return|business": 2007,
-        "roundtrip|business": 3427
-      }
-    },
-    {
       "at": "2026-09-21T16:33:21.790678+00:00",
       "n_options": 91,
       "n_new": 11,
@@ -7826,6 +7902,21 @@
         "outbound|business": 2932,
         "return|business": 2537,
         "roundtrip|business": 5729
+      }
+    },
+    {
+      "at": "2026-12-21T19:54:28.852476+00:00",
+      "n_options": 152,
+      "n_new": 6,
+      "n_gone": 2,
+      "n_drops": 1,
+      "cash_lowest": {
+        "outbound|economy": 479,
+        "return|economy": 952,
+        "roundtrip|economy": 1270,
+        "outbound|business": 2335,
+        "return|business": 2755,
+        "roundtrip|business": 5562
       }
     }
   ]
